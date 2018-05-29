@@ -5,4 +5,4 @@ The RK numerical methods offer a way to approximately determine the trend of a f
 
 - ***LU Factorization.***
 The LU factorization is a matrix operation performed before the back resolution of a system with that matrix as associated matrix (Ax = b).
-It produces A Lower-triangular matrix (L), an Upper-triangular other (U) and a matrix P of pivoting so that PA = LU. U coincides with the matrix resulting from Gaussian elimination on A. After factoring, the system can be solved first solving the system Ux = y, and then Ly = b. Using this algorithm, a system can be solved with *O(n^2)* operations rather than *O(n^3)*.
+It produces a Lower-triangular matrix (L), an Upper-triangular other (U) and a matrix P of pivoting so that PA = LU. U coincides with the matrix resulting from Gaussian elimination on A. After factoring, the system can be solved first solving the system Ux = y, and then Ly = b. Using this algorithm, a system can be solved with *O(n^2)* operations rather than *O(n^3)*.
